@@ -1,5 +1,9 @@
 # Shining Buddy
 
+<img src="brand/shining-buddy-art-logo.png" alt="闪光巴蒂 · Shining Buddy" width="420">
+
+品牌素材：[艺术 Logo 透明 PNG](brand/shining-buddy-art-logo.png) · [方形应用图标 PNG](brand/shining-buddy-icon.png)
+
 Shining Buddy 是运行在个人电脑或独立服务器上的个人助理，提供 WebUI、微信 iLink 对话、项目与会话、定时任务、Skill、记忆和成果文件管理。
 
 本仓库提供安装包、发行说明、使用手册和问题反馈入口。核心源码不在本仓库发布。安装包随附运行所需的 JavaScript 和脚本，仍可被提取或逆向。
@@ -34,7 +38,7 @@ shasum -a 256 -c SHA256SUMS
 sha256sum -c SHA256SUMS
 ```
 
-只下载一个附件时，可将该文件的 SHA256 与清单对应行比较。GitHub 自动显示的 `Source code (zip/tar.gz)` 仅包含本发行仓库文档，请从 Assets 选择安装包。
+只下载一个附件时，可将该文件的 SHA256 与清单对应行比较。GitHub 自动显示的 `Source code (zip/tar.gz)` 仅包含本发行仓库文档和品牌素材，请从 Assets 选择安装包。
 
 普通发行包不附带核心开发工程。核心代码开发需要显式提供匹配版本的源码；日常记忆、Skill、任务、指令与权限配置不依赖该开发工程。
 
